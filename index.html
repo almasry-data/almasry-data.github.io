@@ -2,15 +2,12 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<!-- This site is hosted on Netlify. Anyone can build and deploy a site
-     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=acc72307-a76e-4dce-a30e-2a7bf2d88a1a
-     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>المصري | إدخال بيانات، تفريغ PDF إلى Excel، تنسيق إكسل وPower BI</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <meta name="description" content="خدمات إدخال بيانات، تفريغ ملفات PDF إلى Excel، تنسيق جداول إكسل، وتقارير ولوحات Power BI للشركات والأفراد. تسليم خلال 2-3 أيام وسرية كاملة للبيانات.">
 <meta name="google-site-verification" content="dL3Lz-m2FSS06ouGdokoRDzdRn5QkXdn_ClfIseWBN4" />
-<link rel="canonical" href="index.html">
+<link rel="canonical" href="https://almasry-data.github.io/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website"><meta property="og:locale" content="ar_AR">
 <meta property="og:site_name" content="المصري">
@@ -144,14 +141,14 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);text-ali
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a href="index.html#top" class="logo" data-i="brand"></a>
-<div class="nl"><a href="index.html#services" data-i="n1"></a><a href="index.html#demo" data-i="n4"></a><a href="index.html#projects" data-i="n5"></a><a href="index.html#work" data-i="n2"></a><a href="blog/index.html">المدونة</a><a href='https://almasry-data.github.io/rates'>الذهب والعملات</a><a href="index.html#order" data-i="n3"></a><button class="lang" id="lb">EN</button></div></div></nav>
+<nav><div class="wrap"><a href="#top" class="logo" data-i="brand"></a>
+<div class="nl"><a href="#services" data-i="n1"></a><a href="#demo" data-i="n4"></a><a href="#projects" data-i="n5"></a><a href="#work" data-i="n2"></a><a href="/blog/">المدونة</a><a href='/rates'>الذهب والعملات</a><a href="#order" data-i="n3"></a><button class="lang" id="lb">EN</button></div></div></nav>
 
 <header class="hero" id="top"><i class="blob b1"></i><i class="blob b2"></i><div class="wrap"><div>
 <span class="badge" data-i="badge"></span>
 <h1 data-h="h1">بياناتك <span>منظمة ودقيقة</span> وجاهزة في وقتها</h1>
 <p data-i="lead">أنا عبدالرحمن، أقدم خدمات إدخال البيانات وتفريغ ملفات PDF إلى Excel وتنسيق الجداول وتقارير Power BI للشركات والمحلات والأفراد.</p>
-<div class="btns"><a class="btn p" href="index.html#order" data-i="cta1"></a><a class="btn g" id="waBtn" target="_blank" rel="noopener" data-i="cta2"></a></div>
+<div class="btns"><a class="btn p" href="#order" data-i="cta1"></a><a class="btn g" id="waBtn" target="_blank" rel="noopener" data-i="cta2"></a></div>
 
 </div><div class="hv" aria-hidden="true"><div class="k"><div><span data-i="hv1"></span><b id="hvn">0</b></div><span>▲ 18%</span></div><div class="bars"><i style="height:45%"></i><i style="height:70%;animation-delay:-.4s"></i><i style="height:55%;animation-delay:-.9s"></i><i style="height:88%;animation-delay:-1.3s"></i><i style="height:62%;animation-delay:-.2s"></i><i style="height:95%;animation-delay:-1.7s"></i><i style="height:75%;animation-delay:-1s"></i></div></div></div></header>
 
@@ -203,7 +200,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);text-ali
 <a class="tgfab" id="tgFab" target="_blank" rel="noopener">Telegram</a>
 <a class="wa" id="waFab" target="_blank" rel="noopener">WhatsApp</a>
 
-<script src="phone-lib.js"></script>
+<script src="/phone-lib.js"></script>
 <script>
 // ===== Settings (edit here) =====
 var ENDPOINT = 'https://script.google.com/macros/s/AKfycbyOxdxPZTwqrYWHtBFcqIHqONoroTLa25oC3fPU-3VlpIg2cJ_E0Oapi5HXfXaxHoDn8g/exec';
@@ -250,7 +247,7 @@ function render(){
  $('#svc').innerHTML=t.svc.map(function(s){return '<div class="card"><div class="ic">'+s[0]+'</div><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div>'}).join('');
  var v=$('#ss').value;$('#ss').innerHTML=t.svc.map(function(s,i){return '<option value="'+T.ar.svc[i][1]+'">'+s[1]+'</option>'}).join('');if(v)$('#ss').value=v;
  var g=SAMPLES.length?SAMPLES:[1,2,3,4,5,6,7];
- $('#gal').innerHTML=g.map(function(x,i){return '<figure>'+(typeof x=='string'?'<img loading="lazy" src="https://almasry-data.github.io/'+x+'" alt="'+CAP[L][i]+'" title="'+CAP[L][i]+'">':'Sample '+x)+'</figure>'}).join('');
+ $('#gal').innerHTML=g.map(function(x,i){return '<figure>'+(typeof x=='string'?'<img loading="lazy" src="'+x+'" alt="'+CAP[L][i]+'" title="'+CAP[L][i]+'">':'Sample '+x)+'</figure>'}).join('');
 }
 $('#lb').onclick=function(){L=L=='ar'?'en':'ar';try{localStorage.setItem('lang',L)}catch(e){}render();if(window.pLocalize)pLocalize()};
 var wa='https://wa.me/'+PHONE;
